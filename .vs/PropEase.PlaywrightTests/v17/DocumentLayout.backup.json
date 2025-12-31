@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Krunal.Chhasatiya\\PROJECT\\PropEase.PlaywrightTests\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0DCC5EF3-C398-C38B-F079-FC63509A616B}|PropEase.PlaywrightTests.csproj|c:\\users\\krunal.chhasatiya\\project\\propease.playwrighttests\\property tests\\wishlistpropertiestests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DCC5EF3-C398-C38B-F079-FC63509A616B}|PropEase.PlaywrightTests.csproj|solutionrelative:property tests\\wishlistpropertiestests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DCC5EF3-C398-C38B-F079-FC63509A616B}|PropEase.PlaywrightTests.csproj|c:\\users\\krunal.chhasatiya\\project\\propease.playwrighttests\\property tests\\searchpropertiestests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DCC5EF3-C398-C38B-F079-FC63509A616B}|PropEase.PlaywrightTests.csproj|solutionrelative:property tests\\searchpropertiestests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DCC5EF3-C398-C38B-F079-FC63509A616B}|PropEase.PlaywrightTests.csproj|c:\\users\\krunal.chhasatiya\\project\\propease.playwrighttests\\fixtures\\clientpropertypagefixture.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DCC5EF3-C398-C38B-F079-FC63509A616B}|PropEase.PlaywrightTests.csproj|solutionrelative:fixtures\\clientpropertypagefixture.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DCC5EF3-C398-C38B-F079-FC63509A616B}|PropEase.PlaywrightTests.csproj|c:\\users\\krunal.chhasatiya\\project\\propease.playwrighttests\\property tests\\editpropertiestests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DCC5EF3-C398-C38B-F079-FC63509A616B}|PropEase.PlaywrightTests.csproj|solutionrelative:property tests\\editpropertiestests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WishlistPropertiesTests.cs",
+              "DocumentMoniker": "C:\\Users\\Krunal.Chhasatiya\\PROJECT\\PropEase.PlaywrightTests\\Property Tests\\WishlistPropertiesTests.cs",
+              "RelativeDocumentMoniker": "Property Tests\\WishlistPropertiesTests.cs",
+              "ToolTip": "C:\\Users\\Krunal.Chhasatiya\\PROJECT\\PropEase.PlaywrightTests\\Property Tests\\WishlistPropertiesTests.cs*",
+              "RelativeToolTip": "Property Tests\\WishlistPropertiesTests.cs*",
+              "ViewState": "AgIAAM0AAAAAAAAAAAAqwOUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T06:10:09.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EditPropertiesTests.cs",
+              "DocumentMoniker": "C:\\Users\\Krunal.Chhasatiya\\PROJECT\\PropEase.PlaywrightTests\\Property Tests\\EditPropertiesTests.cs",
+              "RelativeDocumentMoniker": "Property Tests\\EditPropertiesTests.cs",
+              "ToolTip": "C:\\Users\\Krunal.Chhasatiya\\PROJECT\\PropEase.PlaywrightTests\\Property Tests\\EditPropertiesTests.cs",
+              "RelativeToolTip": "Property Tests\\EditPropertiesTests.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwDcAAABmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T05:10:27.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClientPropertyPageFixture.cs",
+              "DocumentMoniker": "C:\\Users\\Krunal.Chhasatiya\\PROJECT\\PropEase.PlaywrightTests\\Fixtures\\ClientPropertyPageFixture.cs",
+              "RelativeDocumentMoniker": "Fixtures\\ClientPropertyPageFixture.cs",
+              "ToolTip": "C:\\Users\\Krunal.Chhasatiya\\PROJECT\\PropEase.PlaywrightTests\\Fixtures\\ClientPropertyPageFixture.cs",
+              "RelativeToolTip": "Fixtures\\ClientPropertyPageFixture.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAkwCAAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T11:41:21.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SearchPropertiesTests.cs",
+              "DocumentMoniker": "C:\\Users\\Krunal.Chhasatiya\\PROJECT\\PropEase.PlaywrightTests\\Property Tests\\SearchPropertiesTests.cs",
+              "RelativeDocumentMoniker": "Property Tests\\SearchPropertiesTests.cs",
+              "ToolTip": "C:\\Users\\Krunal.Chhasatiya\\PROJECT\\PropEase.PlaywrightTests\\Property Tests\\SearchPropertiesTests.cs",
+              "RelativeToolTip": "Property Tests\\SearchPropertiesTests.cs",
+              "ViewState": "AgIAAPcBAAAAAAAAAAAcwOcBAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T11:35:44.845Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
